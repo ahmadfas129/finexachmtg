@@ -1,0 +1,8 @@
+{
+  "nav": {"home": "Beranda", "markets": "Pasar", "products": "Produk", "insights": "Wawasan", "pricing": "Harga", "contact": "Kontak", "login": "Masuk", "signup": "Daftar", "adminLogin": "Login Admin", "dashboard": "Dasbor", "logout": "Keluar"},
+  "home": {"title": "Finexa Capital Markets", "subtitle": "Platform Data Keuangan dan Analisis Canggih", "description": "Akses data pasar real-time, analisis komprehensif, dan wawasan profesional.", "getStarted": "Mulai", "learnMore": "Pelajari Lebih Lanjut"},
+  "pricing": {"title": "Pilih Paket Anda", "subtitle": "Pilih paket yang sempurna untuk kebutuhan Anda", "monthly": "/ bulan", "subscribe": "Berlangganan Sekarang", "starter": "Pemula", "professional": "Profesional", "enterprise": "Perusahaan"},
+  "auth": {"login": "Masuk", "signup": "Daftar", "email": "Email", "password": "Kata Sandi", "name": "Nama Lengkap", "confirmPassword": "Konfirmasi Kata Sandi", "forgotPassword": "Lupa Kata Sandi?", "noAccount": "Belum punya akun?", "hasAccount": "Sudah punya akun?", "signupHere": "Daftar di sini", "loginHere": "Masuk di sini"},
+  "dashboard": {"welcome": "Selamat Datang", "subscription": "Status Langganan", "plan": "Paket Saat Ini", "billing": "Riwayat Tagihan", "settings": "Pengaturan Akun"},
+  "admin": {"title": "Dasbor Admin", "users": "Pengguna", "subscriptions": "Langganan", "analytics": "Analitik", "logs": "Log Aktivitas"}
+}

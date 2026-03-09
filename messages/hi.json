@@ -1,0 +1,8 @@
+{
+  "nav": {"home": "होम", "markets": "बाजार", "products": "उत्पाद", "insights": "जानकारी", "pricing": "मूल्य", "contact": "संपर्क", "login": "लॉगिन", "signup": "साइन अप", "adminLogin": "एडमिन लॉगिन", "dashboard": "डैशबोर्ड", "logout": "लॉगआउट"},
+  "home": {"title": "Finexa Capital Markets", "subtitle": "उन्नत वित्तीय डेटा और विश्लेषण प्लेटफ़ॉर्म", "description": "रीयल-टाइम बाजार डेटा, व्यापक विश्लेषण और पेशेवर जानकारी तक पहुंच।", "getStarted": "शुरू करें", "learnMore": "अधिक जानें"},
+  "pricing": {"title": "अपनी योजना चुनें", "subtitle": "अपनी आवश्यकताओं के लिए सही योजना चुनें", "monthly": "/ महीना", "subscribe": "अभी सदस्यता लें", "starter": "स्टार्टर", "professional": "प्रोफेशनल", "enterprise": "एंटरप्राइज"},
+  "auth": {"login": "लॉगिन", "signup": "साइन अप", "email": "ईमेल", "password": "पासवर्ड", "name": "पूरा नाम", "confirmPassword": "पासवर्ड की पुष्टि करें", "forgotPassword": "पासवर्ड भूल गए?", "noAccount": "खाता नहीं है?", "hasAccount": "पहले से खाता है?", "signupHere": "यहां साइन अप करें", "loginHere": "यहां लॉगिन करें"},
+  "dashboard": {"welcome": "स्वागत है", "subscription": "सदस्यता स्थिति", "plan": "वर्तमान योजना", "billing": "बिलिंग इतिहास", "settings": "खाता सेटिंग्स"},
+  "admin": {"title": "एडमिन डैशबोर्ड", "users": "उपयोगकर्ता", "subscriptions": "सदस्यताएं", "analytics": "विश्लेषण", "logs": "गतिविधि लॉग"}
+}

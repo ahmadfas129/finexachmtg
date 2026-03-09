@@ -1,0 +1,8 @@
+{
+  "nav": {"home": "Ana Sayfa", "markets": "Piyasalar", "products": "Ürünler", "insights": "İçgörüler", "pricing": "Fiyatlandırma", "contact": "İletişim", "login": "Giriş", "signup": "Kayıt", "adminLogin": "Admin Girişi", "dashboard": "Gösterge Paneli", "logout": "Çıkış"},
+  "home": {"title": "Finexa Capital Markets", "subtitle": "Gelişmiş Finansal Veri ve Analiz Platformu", "description": "Gerçek zamanlı piyasa verilerine, kapsamlı analizlere ve profesyonel içgörülere erişin.", "getStarted": "Başlayın", "learnMore": "Daha Fazla Bilgi"},
+  "pricing": {"title": "Planınızı Seçin", "subtitle": "İhtiyaçlarınız için mükemmel planı seçin", "monthly": "/ ay", "subscribe": "Şimdi Abone Ol", "starter": "Başlangıç", "professional": "Profesyonel", "enterprise": "Kurumsal"},
+  "auth": {"login": "Giriş", "signup": "Kayıt", "email": "E-posta", "password": "Şifre", "name": "Tam Ad", "confirmPassword": "Şifreyi Onayla", "forgotPassword": "Şifrenizi mi unuttunuz?", "noAccount": "Hesabınız yok mu?", "hasAccount": "Zaten hesabınız var mı?", "signupHere": "Buradan kayıt olun", "loginHere": "Buradan giriş yapın"},
+  "dashboard": {"welcome": "Hoş Geldiniz", "subscription": "Abonelik Durumu", "plan": "Mevcut Plan", "billing": "Fatura Geçmişi", "settings": "Hesap Ayarları"},
+  "admin": {"title": "Admin Paneli", "users": "Kullanıcılar", "subscriptions": "Abonelikler", "analytics": "Analitik", "logs": "Etkinlik Günlükleri"}
+}

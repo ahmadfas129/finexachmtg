@@ -1,0 +1,8 @@
+{
+  "nav": {"home": "ホーム", "markets": "マーケット", "products": "製品", "insights": "インサイト", "pricing": "料金", "contact": "お問い合わせ", "login": "ログイン", "signup": "サインアップ", "adminLogin": "管理者ログイン", "dashboard": "ダッシュボード", "logout": "ログアウト"},
+  "home": {"title": "Finexa Capital Markets", "subtitle": "高度な金融データと分析プラットフォーム", "description": "リアルタイムの市場データ、包括的な分析、プロフェッショナルな洞察にアクセス。", "getStarted": "始める", "learnMore": "詳細を見る"},
+  "pricing": {"title": "プランを選択", "subtitle": "ニーズに最適なプランを選択してください", "monthly": "/ 月", "subscribe": "今すぐ購読", "starter": "スターター", "professional": "プロフェッショナル", "enterprise": "エンタープライズ"},
+  "auth": {"login": "ログイン", "signup": "サインアップ", "email": "メール", "password": "パスワード", "name": "フルネーム", "confirmPassword": "パスワードを確認", "forgotPassword": "パスワードをお忘れですか？", "noAccount": "アカウントをお持ちでないですか？", "hasAccount": "既にアカウントをお持ちですか？", "signupHere": "こちらでサインアップ", "loginHere": "こちらでログイン"},
+  "dashboard": {"welcome": "ようこそ", "subscription": "サブスクリプションステータス", "plan": "現在のプラン", "billing": "請求履歴", "settings": "アカウント設定"},
+  "admin": {"title": "管理者ダッシュボード", "users": "ユーザー", "subscriptions": "サブスクリプション", "analytics": "分析", "logs": "アクティビティログ"}
+}

@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "home": "Home",
+    "markets": "Markets",
+    "products": "Products",
+    "insights": "Insights",
+    "pricing": "Pricing",
+    "contact": "Contact",
+    "login": "Login",
+    "signup": "Sign Up",
+    "adminLogin": "Admin Login",
+    "dashboard": "Dashboard",
+    "logout": "Logout"
+  },
+  "home": {
+    "title": "Finexa Capital Markets",
+    "subtitle": "Advanced Financial Data & Analytics Platform",
+    "description": "Access real-time market data, comprehensive analytics, and professional insights for informed trading decisions.",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More"
+  },
+  "pricing": {
+    "title": "Choose Your Plan",
+    "subtitle": "Select the perfect plan for your needs",
+    "monthly": "/ month",
+    "subscribe": "Subscribe Now",
+    "starter": "Starter",
+    "professional": "Professional",
+    "enterprise": "Enterprise"
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email",
+    "password": "Password",
+    "name": "Full Name",
+    "confirmPassword": "Confirm Password",
+    "forgotPassword": "Forgot Password?",
+    "noAccount": "Don't have an account?",
+    "hasAccount": "Already have an account?",
+    "signupHere": "Sign up here",
+    "loginHere": "Login here"
+  },
+  "dashboard": {
+    "welcome": "Welcome",
+    "subscription": "Subscription Status",
+    "plan": "Current Plan",
+    "billing": "Billing History",
+    "settings": "Account Settings"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "users": "Users",
+    "subscriptions": "Subscriptions",
+    "analytics": "Analytics",
+    "logs": "Activity Logs"
+  }
+}

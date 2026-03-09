@@ -1,0 +1,58 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "markets": "Mercados",
+    "products": "Productos",
+    "insights": "Perspectivas",
+    "pricing": "Precios",
+    "contact": "Contacto",
+    "login": "Iniciar sesión",
+    "signup": "Registrarse",
+    "adminLogin": "Acceso Admin",
+    "dashboard": "Panel",
+    "logout": "Cerrar sesión"
+  },
+  "home": {
+    "title": "Finexa Capital Markets",
+    "subtitle": "Plataforma Avanzada de Datos Financieros y Análisis",
+    "description": "Acceda a datos de mercado en tiempo real, análisis completos e información profesional para decisiones comerciales informadas.",
+    "getStarted": "Comenzar",
+    "learnMore": "Más información"
+  },
+  "pricing": {
+    "title": "Elija su plan",
+    "subtitle": "Seleccione el plan perfecto para sus necesidades",
+    "monthly": "/ mes",
+    "subscribe": "Suscribirse ahora",
+    "starter": "Inicial",
+    "professional": "Profesional",
+    "enterprise": "Empresarial"
+  },
+  "auth": {
+    "login": "Iniciar sesión",
+    "signup": "Registrarse",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "name": "Nombre completo",
+    "confirmPassword": "Confirmar contraseña",
+    "forgotPassword": "¿Olvidó su contraseña?",
+    "noAccount": "¿No tiene una cuenta?",
+    "hasAccount": "¿Ya tiene una cuenta?",
+    "signupHere": "Regístrese aquí",
+    "loginHere": "Inicie sesión aquí"
+  },
+  "dashboard": {
+    "welcome": "Bienvenido",
+    "subscription": "Estado de suscripción",
+    "plan": "Plan actual",
+    "billing": "Historial de facturación",
+    "settings": "Configuración de cuenta"
+  },
+  "admin": {
+    "title": "Panel de administración",
+    "users": "Usuarios",
+    "subscriptions": "Suscripciones",
+    "analytics": "Análisis",
+    "logs": "Registros de actividad"
+  }
+}

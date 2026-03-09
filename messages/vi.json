@@ -1,0 +1,8 @@
+{
+  "nav": {"home": "Trang chủ", "markets": "Thị trường", "products": "Sản phẩm", "insights": "Thông tin chi tiết", "pricing": "Giá", "contact": "Liên hệ", "login": "Đăng nhập", "signup": "Đăng ký", "adminLogin": "Đăng nhập Admin", "dashboard": "Bảng điều khiển", "logout": "Đăng xuất"},
+  "home": {"title": "Finexa Capital Markets", "subtitle": "Nền tảng Dữ liệu Tài chính và Phân tích Nâng cao", "description": "Truy cập dữ liệu thị trường thời gian thực, phân tích toàn diện và thông tin chi tiết chuyên nghiệp.", "getStarted": "Bắt đầu", "learnMore": "Tìm hiểu thêm"},
+  "pricing": {"title": "Chọn Gói của Bạn", "subtitle": "Chọn gói hoàn hảo cho nhu cầu của bạn", "monthly": "/ tháng", "subscribe": "Đăng ký ngay", "starter": "Khởi đầu", "professional": "Chuyên nghiệp", "enterprise": "Doanh nghiệp"},
+  "auth": {"login": "Đăng nhập", "signup": "Đăng ký", "email": "Email", "password": "Mật khẩu", "name": "Họ và tên", "confirmPassword": "Xác nhận mật khẩu", "forgotPassword": "Quên mật khẩu?", "noAccount": "Chưa có tài khoản?", "hasAccount": "Đã có tài khoản?", "signupHere": "Đăng ký tại đây", "loginHere": "Đăng nhập tại đây"},
+  "dashboard": {"welcome": "Chào mừng", "subscription": "Trạng thái đăng ký", "plan": "Gói hiện tại", "billing": "Lịch sử thanh toán", "settings": "Cài đặt tài khoản"},
+  "admin": {"title": "Bảng điều khiển quản trị", "users": "Người dùng", "subscriptions": "Đăng ký", "analytics": "Phân tích", "logs": "Nhật ký hoạt động"}
+}

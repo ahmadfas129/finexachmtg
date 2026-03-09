@@ -1,0 +1,8 @@
+{
+  "nav": {"home": "ہوم", "markets": "مارکیٹس", "products": "پروڈکٹس", "insights": "بصیرت", "pricing": "قیمتیں", "contact": "رابطہ", "login": "لاگ ان", "signup": "سائن اپ", "adminLogin": "ایڈمن لاگ ان", "dashboard": "ڈیش بورڈ", "logout": "لاگ آؤٹ"},
+  "home": {"title": "Finexa Capital Markets", "subtitle": "جدید مالیاتی ڈیٹا اور تجزیاتی پلیٹ فارم", "description": "ریئل ٹائم مارکیٹ ڈیٹا، جامع تجزیات اور پیشہ ورانہ بصیرت تک رسائی حاصل کریں۔", "getStarted": "شروع کریں", "learnMore": "مزید جانیں"},
+  "pricing": {"title": "اپنا پلان منتخب کریں", "subtitle": "اپنی ضروریات کے لیے بہترین پلان منتخب کریں", "monthly": "/ مہینہ", "subscribe": "ابھی سبسکرائب کریں", "starter": "ابتدائی", "professional": "پیشہ ورانہ", "enterprise": "انٹرپرائز"},
+  "auth": {"login": "لاگ ان", "signup": "سائن اپ", "email": "ای میل", "password": "پاس ورڈ", "name": "پورا نام", "confirmPassword": "پاس ورڈ کی تصدیق کریں", "forgotPassword": "پاس ورڈ بھول گئے؟", "noAccount": "اکاؤنٹ نہیں ہے؟", "hasAccount": "پہلے سے اکاؤنٹ ہے؟", "signupHere": "یہاں سائن اپ کریں", "loginHere": "یہاں لاگ ان کریں"},
+  "dashboard": {"welcome": "خوش آمدید", "subscription": "سبسکرپشن کی حیثیت", "plan": "موجودہ پلان", "billing": "بلنگ کی تاریخ", "settings": "اکاؤنٹ کی ترتیبات"},
+  "admin": {"title": "ایڈمن ڈیش بورڈ", "users": "صارفین", "subscriptions": "سبسکرپشنز", "analytics": "تجزیات", "logs": "سرگرمی کے لاگز"}
+}

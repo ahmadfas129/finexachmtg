@@ -1,0 +1,8 @@
+{
+  "nav": {"home": "Главная", "markets": "Рынки", "products": "Продукты", "insights": "Аналитика", "pricing": "Цены", "contact": "Контакты", "login": "Войти", "signup": "Регистрация", "adminLogin": "Вход Админ", "dashboard": "Панель", "logout": "Выход"},
+  "home": {"title": "Finexa Capital Markets", "subtitle": "Продвинутая платформа финансовых данных и аналитики", "description": "Доступ к рыночным данным в реальном времени, комплексной аналитике и профессиональным инсайтам.", "getStarted": "Начать", "learnMore": "Узнать больше"},
+  "pricing": {"title": "Выберите свой план", "subtitle": "Выберите идеальный план для ваших нужд", "monthly": "/ месяц", "subscribe": "Подписаться сейчас", "starter": "Стартовый", "professional": "Профессиональный", "enterprise": "Корпоративный"},
+  "auth": {"login": "Войти", "signup": "Регистрация", "email": "Электронная почта", "password": "Пароль", "name": "Полное имя", "confirmPassword": "Подтвердите пароль", "forgotPassword": "Забыли пароль?", "noAccount": "Нет аккаунта?", "hasAccount": "Уже есть аккаунт?", "signupHere": "Зарегистрируйтесь здесь", "loginHere": "Войдите здесь"},
+  "dashboard": {"welcome": "Добро пожаловать", "subscription": "Статус подписки", "plan": "Текущий план", "billing": "История платежей", "settings": "Настройки аккаунта"},
+  "admin": {"title": "Панель администратора", "users": "Пользователи", "subscriptions": "Подписки", "analytics": "Аналитика", "logs": "Журналы активности"}
+}

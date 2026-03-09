@@ -1,0 +1,8 @@
+{
+  "nav": {"home": "Hem", "markets": "Marknader", "products": "Produkter", "insights": "Insikter", "pricing": "Priser", "contact": "Kontakt", "login": "Logga in", "signup": "Registrera", "adminLogin": "Admin-inloggning", "dashboard": "Instrumentpanel", "logout": "Logga ut"},
+  "home": {"title": "Finexa Capital Markets", "subtitle": "Avancerad finansiell data- och analysplattform", "description": "Få tillgång till marknadsdata i realtid, omfattande analyser och professionella insikter.", "getStarted": "Kom igång", "learnMore": "Läs mer"},
+  "pricing": {"title": "Välj din plan", "subtitle": "Välj den perfekta planen för dina behov", "monthly": "/ månad", "subscribe": "Prenumerera nu", "starter": "Start", "professional": "Professionell", "enterprise": "Företag"},
+  "auth": {"login": "Logga in", "signup": "Registrera", "email": "E-post", "password": "Lösenord", "name": "Fullständigt namn", "confirmPassword": "Bekräfta lösenord", "forgotPassword": "Glömt lösenord?", "noAccount": "Har du inget konto?", "hasAccount": "Har du redan ett konto?", "signupHere": "Registrera här", "loginHere": "Logga in här"},
+  "dashboard": {"welcome": "Välkommen", "subscription": "Prenumerationsstatus", "plan": "Nuvarande plan", "billing": "Fakturahistorik", "settings": "Kontoinställningar"},
+  "admin": {"title": "Admin-instrumentpanel", "users": "Användare", "subscriptions": "Prenumerationer", "analytics": "Analys", "logs": "Aktivitetsloggar"}
+}

@@ -1,0 +1,8 @@
+{
+  "nav": {"home": "Startseite", "markets": "Märkte", "products": "Produkte", "insights": "Einblicke", "pricing": "Preise", "contact": "Kontakt", "login": "Anmelden", "signup": "Registrieren", "adminLogin": "Admin-Anmeldung", "dashboard": "Dashboard", "logout": "Abmelden"},
+  "home": {"title": "Finexa Capital Markets", "subtitle": "Erweiterte Finanzdaten- und Analyseplattform", "description": "Zugriff auf Echtzeit-Marktdaten, umfassende Analysen und professionelle Einblicke.", "getStarted": "Loslegen", "learnMore": "Mehr erfahren"},
+  "pricing": {"title": "Wählen Sie Ihren Plan", "subtitle": "Wählen Sie den perfekten Plan für Ihre Bedürfnisse", "monthly": "/ Monat", "subscribe": "Jetzt abonnieren", "starter": "Starter", "professional": "Professionell", "enterprise": "Unternehmen"},
+  "auth": {"login": "Anmelden", "signup": "Registrieren", "email": "E-Mail", "password": "Passwort", "name": "Vollständiger Name", "confirmPassword": "Passwort bestätigen", "forgotPassword": "Passwort vergessen?", "noAccount": "Kein Konto?", "hasAccount": "Bereits ein Konto?", "signupHere": "Hier registrieren", "loginHere": "Hier anmelden"},
+  "dashboard": {"welcome": "Willkommen", "subscription": "Abonnementstatus", "plan": "Aktueller Plan", "billing": "Rechnungsverlauf", "settings": "Kontoeinstellungen"},
+  "admin": {"title": "Admin-Dashboard", "users": "Benutzer", "subscriptions": "Abonnements", "analytics": "Analysen", "logs": "Aktivitätsprotokolle"}
+}

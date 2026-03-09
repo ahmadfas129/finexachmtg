@@ -1,0 +1,8 @@
+{
+  "nav": {"home": "الرئيسية", "markets": "الأسواق", "products": "المنتجات", "insights": "الرؤى", "pricing": "الأسعار", "contact": "اتصل", "login": "تسجيل الدخول", "signup": "التسجيل", "adminLogin": "دخول المسؤول", "dashboard": "لوحة التحكم", "logout": "تسجيل الخروج"},
+  "home": {"title": "Finexa Capital Markets", "subtitle": "منصة متقدمة للبيانات المالية والتحليلات", "description": "الوصول إلى بيانات السوق في الوقت الفعلي والتحليلات الشاملة والرؤى المهنية.", "getStarted": "ابدأ", "learnMore": "تعلم المزيد"},
+  "pricing": {"title": "اختر خطتك", "subtitle": "حدد الخطة المثالية لاحتياجاتك", "monthly": "/ شهر", "subscribe": "اشترك الآن", "starter": "المبتدئ", "professional": "المحترف", "enterprise": "المؤسسة"},
+  "auth": {"login": "تسجيل الدخول", "signup": "التسجيل", "email": "البريد الإلكتروني", "password": "كلمة المرور", "name": "الاسم الكامل", "confirmPassword": "تأكيد كلمة المرور", "forgotPassword": "هل نسيت كلمة المرور؟", "noAccount": "ليس لديك حساب؟", "hasAccount": "هل لديك حساب بالفعل؟", "signupHere": "سجل هنا", "loginHere": "سجل الدخول هنا"},
+  "dashboard": {"welcome": "مرحبا", "subscription": "حالة الاشتراك", "plan": "الخطة الحالية", "billing": "سجل الفواتير", "settings": "إعدادات الحساب"},
+  "admin": {"title": "لوحة تحكم المسؤول", "users": "المستخدمون", "subscriptions": "الاشتراكات", "analytics": "التحليلات", "logs": "سجلات النشاط"}
+}

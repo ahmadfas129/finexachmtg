@@ -1,0 +1,8 @@
+{
+  "nav": {"home": "Home", "markets": "Markten", "products": "Producten", "insights": "Inzichten", "pricing": "Prijzen", "contact": "Contact", "login": "Inloggen", "signup": "Registreren", "adminLogin": "Admin Login", "dashboard": "Dashboard", "logout": "Uitloggen"},
+  "home": {"title": "Finexa Capital Markets", "subtitle": "Geavanceerd financieel data- en analyseplatform", "description": "Toegang tot realtime marktgegevens, uitgebreide analyses en professionele inzichten.", "getStarted": "Aan de slag", "learnMore": "Meer informatie"},
+  "pricing": {"title": "Kies uw plan", "subtitle": "Selecteer het perfecte plan voor uw behoeften", "monthly": "/ maand", "subscribe": "Nu abonneren", "starter": "Starter", "professional": "Professioneel", "enterprise": "Enterprise"},
+  "auth": {"login": "Inloggen", "signup": "Registreren", "email": "E-mail", "password": "Wachtwoord", "name": "Volledige naam", "confirmPassword": "Bevestig wachtwoord", "forgotPassword": "Wachtwoord vergeten?", "noAccount": "Geen account?", "hasAccount": "Heeft u al een account?", "signupHere": "Registreer hier", "loginHere": "Log hier in"},
+  "dashboard": {"welcome": "Welkom", "subscription": "Abonnementsstatus", "plan": "Huidig​ plan", "billing": "Factureringsgeschiedenis", "settings": "Accountinstellingen"},
+  "admin": {"title": "Admin Dashboard", "users": "Gebruikers", "subscriptions": "Abonnementen", "analytics": "Analyses", "logs": "Activiteitenlogs"}
+}
